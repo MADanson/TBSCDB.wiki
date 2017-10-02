@@ -2,7 +2,7 @@
 
 Connecting on a local network:
 On a C Sharp Socket Connection
-IP address: 127.0.0.1 Port 8008
+The system uses the machines first Ip address stored in [0] and Port 8085.
 Although if it works correctly it should connect everything automatically
 
 The Backup runs every ten minutes by default but will should load the last saved settings.
